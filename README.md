@@ -1,26 +1,19 @@
-# Shopping-app-with-Python
-A simple, console-based shopping application built in Python.
-Users can browse products, add them to a cart, and checkout, while admins can manage products and categories.
+# Shopping App Demo
 
-Features
-- User Features
+A console-style marketplace simulation implemented in
+[`shopping_app.ipynb`](shopping_app.ipynb).
+It demonstrates an in-memory product catalog, user/admin flows, cart
+operations, and checkout.
 
-Login with username and password
+## Run
 
-Browse product catalog
+Open the notebook in Jupyter or Google Colab and run its cells in order. It
+uses Python's standard library and includes sample products and accounts; no
+external data or third-party packages are required.
 
-Add or remove products from the cart
+## Security and limitations
 
-View cart summary and total cost
-
-Checkout using different payment methods (e.g., UPI)
-
-- Admin Features
-
-Secure admin login
-
-Add, update, or delete products
-
-Add or delete categories
-
-View complete product catalog
+This is a learning demo only. User accounts and passwords are hard-coded
+examples, and all state is stored in memory. There is no secure password
+storage, real authentication, payment processing, or persistent database.
+Do not reuse the sample credentials or use this notebook for real purchases.
